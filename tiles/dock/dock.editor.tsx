@@ -19,6 +19,7 @@ const panelText = (id: string, text: string) => ({
 
 export default defineEditorSide({
   // an empty dock renders an empty grid — the specimen is a small workbench of three panels
+  previewSize: 'wide',
   preview: {
     children: [{
       id: 'dock',

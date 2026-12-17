@@ -4,6 +4,7 @@ import '@mosetta/ui/base.css';
 import '@mosetta/ui/typography.css';
 
 export default defineEditorSide({
+  previewSize: 'compact',
   preview: 'self',
   Component() {
     return (

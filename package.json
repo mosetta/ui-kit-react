@@ -1,6 +1,6 @@
 {
   "name": "@mosetta/ui-kit-react",
-  "version": "0.0.15",
+  "version": "0.0.16",
   "description": "@mosetta/ui-kit-react tile palette (react component kit): declarative blocks over @mosetta/ui + the dock layout block (dockview)",
   "repository": {
     "type": "git",
@@ -18,17 +18,17 @@
     "base": true
   },
   "dependencies": {
-    "@mosetta/core": "0.0.59",
-    "@mosetta/di": "0.0.59",
-    "@mosetta/react": "0.0.59",
-    "@mosetta/settings": "0.0.59",
-    "@mosetta/ui": "0.0.60-stage.20261213203600",
+    "@mosetta/core": "0.0.61-stage.20261216232852",
+    "@mosetta/di": "0.0.61-stage.20261216232852",
+    "@mosetta/react": "0.0.61-stage.20261216232852",
+    "@mosetta/settings": "0.0.61-stage.20261216232852",
+    "@mosetta/ui": "0.0.61-stage.20261216232852",
     "dockview-react": "7.0.4",
     "react": "19.2.0"
   },
   "devDependencies": {
-    "@mosetta/cli": "0.0.60-stage.20261213180041",
-    "@mosetta/testing": "0.0.9",
+    "@mosetta/cli": "0.0.61-stage.20261216232852",
+    "@mosetta/testing": "0.0.11-stage.20261216232852",
     "@types/node": "26.6.10",
     "@types/react": "19.2.17",
     "@types/react-dom": "19.2.3",
@@ -60,13 +60,7 @@
     "overrides": {
       "react": "19.2.0",
       "react-dom": "19.2.0",
-      "scheduler": "0.27.0",
-      "@mosetta/testing>@mosetta/core": "0.0.59",
-      "@mosetta/testing>@mosetta/react": "0.0.59",
-      "@mosetta/testing>@mosetta/di": "0.0.59",
-      "@mosetta/testing>@mosetta/runtime": "0.0.59",
-      "@mosetta/testing>@mosetta/server-action": "0.0.59",
-      "@mosetta/testing>@mosetta/telemetry": "0.0.13"
+      "scheduler": "0.27.0"
     }
   }
 }

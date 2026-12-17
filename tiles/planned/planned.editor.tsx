@@ -13,6 +13,7 @@ const UI = (name: string) => `@mosetta/ui-kit-react@0.0.1/${name}`;
 
 export default defineEditorSide<IPlannedSettings>({
   // an empty title says nothing — the specimen stands for a cart
+  previewSize: 'wide',
   preview: {
     children: [{ id: 'planned', reference: UI('planned'), settings: { title: 'Shopping cart', note: 'needs a payment provider connected', size: 'section' }, children: [] }],
   },

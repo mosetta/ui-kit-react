@@ -13,6 +13,7 @@ const UI = (name: string) => `@mosetta/ui-kit-react@0.0.1/${name}`;
 
 export default defineEditorSide<IThemeSwitchSettings>({
   // a switch outside a theme switches nothing: the specimen sits inside one
+  previewSize: 'compact',
   preview: {
     children: [{
       id: 'switch-theme',

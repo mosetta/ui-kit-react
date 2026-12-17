@@ -1,5 +1,9 @@
 # @mosetta/ui-kit-react
 
+## 0.0.16
+
+- Size palette previews for layout blocks and small controls.
+
 ## 0.0.15
 
 - Use the public UI theme and dock providers with the published Author SDK.

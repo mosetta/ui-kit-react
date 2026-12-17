@@ -14,6 +14,7 @@ const LEVELS = [1, 2, 3, 4] as const;
 
 export default defineEditorSide<IHeadingSettings>({
   // stands on its own with its default settings — the common preview says everything
+  previewSize: 'compact',
   preview: 'self',
   // the block's states worth seeing side by side — its page in the workbench shows each live
   variants: [

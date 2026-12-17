@@ -10,6 +10,7 @@ import { IItemSettings, ITEM_PARTS } from './itemCommon';
 
 export default defineEditorSide({
   // an item on its own is a bullet without a list — the specimen wraps it in one
+  previewSize: 'compact',
   preview: {
     children: [{
       id: 'item-list',

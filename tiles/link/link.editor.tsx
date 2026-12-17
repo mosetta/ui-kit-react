@@ -9,6 +9,7 @@ import '@mosetta/ui/styler.css';
 import { ILinkSettings, LINK_PARTS } from './linkCommon';
 
 export default defineEditorSide<ILinkSettings>({
+  previewSize: 'compact',
   preview: 'self',
   // the block's states worth seeing side by side — its page in the workbench shows each live
   variants: [

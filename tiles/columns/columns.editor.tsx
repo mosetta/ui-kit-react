@@ -14,6 +14,7 @@ const column = (id: string, text: string) => ({ id, reference: TEXT, settings: {
 
 export default defineEditorSide<IColumnsSettings>({
   // empty columns render as nothing — the specimen fills two
+  previewSize: 'wide',
   preview: {
     children: [{
       id: 'columns',

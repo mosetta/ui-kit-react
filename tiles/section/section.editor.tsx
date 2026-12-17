@@ -12,6 +12,7 @@ const UI = (name: string) => `@mosetta/ui-kit-react@0.0.1/${name}`;
 
 export default defineEditorSide<ISectionSettings>({
   // an empty band says nothing — the specimen is a band with a heading and a line in its column
+  previewSize: 'wide',
   preview: {
     children: [{
       id: 'section',

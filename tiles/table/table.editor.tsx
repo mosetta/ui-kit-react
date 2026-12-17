@@ -8,6 +8,7 @@ import { ITableSettings, TABLE_PARTS } from './tableCommon';
 import './table.styles.css';
 
 export default defineEditorSide<ITableSettings>({
+  previewSize: 'wide',
   preview: 'self',
   // the block's states worth seeing side by side — its page in the workbench shows each live
   variants: [
