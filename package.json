@@ -1,6 +1,6 @@
 {
   "name": "@mosetta/ui-kit-react",
-  "version": "0.0.16",
+  "version": "0.0.17",
   "description": "@mosetta/ui-kit-react tile palette (react component kit): declarative blocks over @mosetta/ui + the dock layout block (dockview)",
   "repository": {
     "type": "git",
@@ -18,17 +18,18 @@
     "base": true
   },
   "dependencies": {
-    "@mosetta/core": "0.0.61-stage.20261216232852",
-    "@mosetta/di": "0.0.61-stage.20261216232852",
-    "@mosetta/react": "0.0.61-stage.20261216232852",
-    "@mosetta/settings": "0.0.61-stage.20261216232852",
-    "@mosetta/ui": "0.0.61-stage.20261216232852",
+    "@mosetta/core": "0.0.63",
+    "@mosetta/di": "0.0.63",
+    "@mosetta/react": "0.0.63",
+    "@mosetta/settings": "0.0.63",
+    "@mosetta/ui": "0.0.63",
     "dockview-react": "7.0.4",
-    "react": "19.2.0"
+    "react": "19.2.0",
+    "@mosetta/media-picker": "0.0.1-stage.20261222101723"
   },
   "devDependencies": {
-    "@mosetta/cli": "0.0.61-stage.20261216232852",
-    "@mosetta/testing": "0.0.11-stage.20261216232852",
+    "@mosetta/cli": "0.0.63",
+    "@mosetta/testing": "0.0.11-stage.20261217121546",
     "@types/node": "26.6.10",
     "@types/react": "19.2.17",
     "@types/react-dom": "19.2.3",
