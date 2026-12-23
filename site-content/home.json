@@ -1,0 +1,34 @@
+{
+  "id": "home",
+  "reference": "@mosetta/editor@0.0.177/page",
+  "pattern": "/",
+  "fallback": "@mosetta/editor@0.0.177/hostFallback",
+  "ssr": true,
+  "meta": {
+    "title": "Mosetta UI Kit — Declarative React Tile Palette",
+    "description": "Everyday page blocks for Mosetta sites: headings, sections, cards, tables, buttons, media, themes, and dock layouts."
+  },
+  "settings": {
+    "versions": {
+      "shared": {
+        "react": { "singleton": true },
+        "react-dom": { "singleton": true },
+        "scheduler": { "singleton": true },
+        "@mosetta/di": { "singleton": true },
+        "@mosetta/runtime": { "singleton": true }
+      }
+    }
+  },
+  "children": [
+    {
+      "id": "ui-kit-showcase",
+      "reference": "@mosetta/ui-kit-react@0.0.17/uiKitShowcase",
+      "children": [],
+      "settings": {
+        "cabinetOrigin": "https://platform.mosetta.link",
+        "docsOrigin": "https://docs.mosetta.dev",
+        "projectOrigin": "https://ui-kit.mosetta.link"
+      }
+    }
+  ]
+}
